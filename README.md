@@ -1,1 +1,1 @@
-Automated commits and PRs come from [@zadykiand](https://github.com/zadykiand), my machine account. Its commits are co-authored by me.
+Automated commits, issues and PRs come from [`zadykian[bot]`](https://github.com/apps/zadykian), my GitHub App. Its commits are co-authored by me.
